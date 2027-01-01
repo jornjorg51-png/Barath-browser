@@ -14,6 +14,7 @@ void main() {
   );
   runApp(const BarathBrowserApp());
 }
+
 class BarathBrowserApp extends StatelessWidget {
   const BarathBrowserApp({super.key});
 
